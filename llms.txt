@@ -1,0 +1,19 @@
+# shipment-video-room-python
+
+> A Python logistics handoff room with scoped video tokens and proof uploads.
+
+## What this repository proves
+
+User outcome: A typed shipment workflow that creates a room and signs its proof file.
+Use case: logistics video handoff
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `os.environ["INFRAI_API_KEY"]`
+
+Infrai capabilities used: rtc.room.create, rtc.token.issue, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_room_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
